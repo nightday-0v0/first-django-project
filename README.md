@@ -1,1 +1,5 @@
-"# first-django-project" 
+# First Django project
+
+## Install
+
+## Run
